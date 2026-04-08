@@ -1,0 +1,7 @@
+{
+  "name": "my-first-claude-marketplace",
+  "source": {
+    "source": "url",
+    "repo": "https://github.com/qinmaopanpan/my-first-claude-marketplace.git"
+  }
+}

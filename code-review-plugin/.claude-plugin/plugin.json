@@ -1,0 +1,9 @@
+{
+  "name": "code-review-plugin",
+  "description": "A plugin that does code-review-plugin",
+  "version": "1.0.0",
+  "author": {
+    "name": "alice",
+    "email": "alice@test.com"
+  }
+}
